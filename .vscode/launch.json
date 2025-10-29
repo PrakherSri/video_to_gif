@@ -1,0 +1,35 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run cli.py",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/cli.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "args": [],
+            "justMyCode": true
+        },
+        {
+            "name": "Debug cli.py with sample args",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/cli.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "args": ["--input", "input.mp4", "--duration", "5"],
+            "justMyCode": true
+        }
+        ,
+        {
+            "name": "Run the UI",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/video_gif_gui.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "justMyCode": true
+        }
+    ]
+}
